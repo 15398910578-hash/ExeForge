@@ -1,0 +1,15 @@
+{
+  "name": "exeforge-netdemo",
+  "version": "0.1.0",
+  "main": "main.js",
+  "author": "ExeForge Test",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "postinstall": "node fake-net.js"
+  },
+  "devDependencies": {
+    "electron": "45.7.0",
+    "electron-builder": "^26.18.0"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "exeforge-errdemo",
+  "version": "0.9.0",
+  "description": "ExeForge 错误映射验收用例(build 脚本失败)",
+  "main": "main.js",
+  "author": "ExeForge Test",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "build": "node build.js"
+  },
+  "devDependencies": {
+    "electron": "45.7.0",
+    "electron-builder": "^26.18.0"
+  }
+}

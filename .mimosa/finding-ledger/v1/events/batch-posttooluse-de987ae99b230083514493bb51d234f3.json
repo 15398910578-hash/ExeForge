@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "mimosa-finding-ledger-batch/v1",
+  "batchId": "posttooluse-de987ae99b230083514493bb51d234f3",
+  "runId": null,
+  "runStatus": "completed",
+  "coverage": {
+    "status": "complete",
+    "reasons": []
+  },
+  "source": {
+    "component": "zcode-hook",
+    "operationId": "PostToolUse"
+  },
+  "revision": null,
+  "diffHash": null,
+  "rulesVersion": null,
+  "sessionHash": "81914c3e4851447e5b57406ed9cf1ccfbf88c6906d64166feba06911642f676d",
+  "reportRef": null,
+  "events": [
+    {
+      "eventId": "hook-b4b7bb98cf32af7f49d1705108433d2e",
+      "findingId": "mimosa-fc0883d45ea89c982635be65",
+      "type": "static_fix_verified",
+      "at": "2026-12-17T09:40:45.097Z",
+      "identity": {
+        "projectRelativeFile": "src/main/sysproc.ts",
+        "ruleId": "security",
+        "codeEvidenceHash": "31925193e24aefe9dcc5ed62b94989fca676416766e50127fe194fd532e52a5e",
+        "confidence": "stable"
+      },
+      "scope": "direct",
+      "line": 67,
+      "endLine": 67,
+      "reasonCode": "static_rescan_passed",
+      "reportedToAgent": false,
+      "evidence": {
+        "kind": "static_scan",
+        "boundary": "observed",
+        "producer": "deterministic",
+        "evidenceHash": "31925193e24aefe9dcc5ed62b94989fca676416766e50127fe194fd532e52a5e"
+      },
+      "sequence": 0
+    },
+    {
+      "eventId": "hook-9e13eda0704196336417a2b5e7185512",
+      "findingId": "mimosa-b8f6e49057a987ea9e61cd8e",
+      "type": "static_fix_verified",
+      "at": "2026-12-17T09:40:45.097Z",
+      "identity": {
+        "projectRelativeFile": "src/main/sysproc.ts",
+        "ruleId": "security",
+        "codeEvidenceHash": "a22d1889bfc93f932759b13cf671ddd36cb4eb529ea6dba78767779bcce8a9bf",
+        "confidence": "stable"
+      },
+      "scope": "direct",
+      "line": 93,
+      "endLine": 93,
+      "reasonCode": "static_rescan_passed",
+      "reportedToAgent": false,
+      "evidence": {
+        "kind": "static_scan",
+        "boundary": "observed",
+        "producer": "deterministic",
+        "evidenceHash": "a22d1889bfc93f932759b13cf671ddd36cb4eb529ea6dba78767779bcce8a9bf"
+      },
+      "sequence": 1
+    }
+  ],
+  "observedFindingIds": [],
+  "verifiedFiles": [],
+  "recordedAt": "2026-12-17T09:40:45.400Z"
+}

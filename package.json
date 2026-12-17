@@ -1,0 +1,27 @@
+{
+  "name": "exeforge",
+  "version": "1.0.0",
+  "description": "把 Electron 项目一键打包成 Windows 完整版安装包与便携版的桌面工具",
+  "main": "out/main/index.js",
+  "author": "ExeForge",
+  "license": "MIT",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "start": "electron-vite preview",
+    "typecheck": "tsc --noEmit",
+    "gen:icon": "node scripts/gen-icon.mjs",
+    "dist": "electron-vite build && electron-builder --win"
+  },
+  "dependencies": {
+    "yaml": "^2.9.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "electron": "45.7.0",
+    "electron-builder": "^26.18.0",
+    "electron-vite": "^6.0.0",
+    "typescript": "^5.9.0",
+    "vite": "^8.4.4"
+  }
+}

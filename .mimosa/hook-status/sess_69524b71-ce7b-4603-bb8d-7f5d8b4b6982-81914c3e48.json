@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "mimosa-hook-status/v1",
+  "recordedAt": "2026-12-17T10:29:20.638Z",
+  "sessionId": "sess_69524b71-ce7b-4603-bb8d-7f5d8b4b6982",
+  "event": "PostToolUse",
+  "toolName": "Write",
+  "file": "C:/Users/15398/.zcode/cli/memories/projects/exeforge-fe7ad1aa6150833d/memory/exeforge-workspace-env-quirks.md",
+  "outcome": "clear",
+  "coverage": "complete",
+  "findingCount": 0,
+  "durationMs": 4,
+  "hostState": "hook_complete",
+  "reportHint": ".mimosa/reports/"
+}

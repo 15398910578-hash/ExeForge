@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:" />
+    <title>ExeForge</title>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <span class="logo">⚒</span>
+        <div>
+          <div class="title">ExeForge</div>
+          <div class="subtitle">Electron 项目一键打包 · Windows 完整版 / 便携版</div>
+        </div>
+      </div>
+      <div class="versions" id="app-versions"></div>
+    </header>
+
+    <main class="layout">
+      <section class="col form-col">
+        <!-- ① 项目 -->
+        <section class="panel">
+          <h2><i>①</i> 项目导入与环境检测</h2>
+          <div class="row">
+            <select id="recent-projects" title="最近项目">
+              <option value="">最近项目…</option>
+            </select>
+            <button id="btn-pick-project" class="ghost">选择项目目录…</button>
+          </div>
+          <div class="project-path" id="project-path">尚未选择项目</div>
+          <div class="chips" id="env-chips"></div>
+          <button id="btn-install-builder" class="ghost accent hidden">⚙ 一键安装 electron-builder(npm i -D)</button>
+          <div id="warn-banner" class="banner warn hidden">
+            <span id="warn-text"></span>
+            <button id="btn-continue-anyway" class="link">仍然继续</button>
+          </div>
+        </section>
+
+        <!-- ② 打包配置 -->
+        <section class="panel">
+          <h2><i>②</i> 打包配置</h2>
+          <div class="grid2">
+            <label>应用名称<input id="f-name" type="text" placeholder="My App" /></label>
+            <label>AppID<input id="f-appid" type="text" placeholder="com.example.app" /></label>
+            <label>版本号<input id="f-version" type="text" placeholder="1.0.0" /></label>
+            <label>作者<input id="f-author" type="text" placeholder="可选" /></label>
+          </div>
+          <label class="field">产物类型
+            <select id="f-type">
+              <option value="both">完整版 + 便携版(默认)</option>
+              <option value="installer">仅完整版(NSIS setup.exe)</option>
+              <option value="portable">仅便携版(单个 exe)</option>
+            </select>
+          </label>
+          <div class="field icon-field">
+            应用图标
+            <span id="icon-info" class="hint">未设置(可选,需 256×256 以上 PNG)</span>
+            <button id="btn-pick-icon" class="ghost">选择 PNG…</button>
+          </div>
+          <div class="switches">
+            <label><input id="f-install" type="checkbox" checked />打包前自动 npm install</label>
+            <label><input id="f-build" type="checkbox" checked />自动执行 build 脚本</label>
+            <label><input id="f-mirror" type="checkbox" checked />国内镜像加速(Electron / builder 二进制)</label>
+          </div>
+          <div class="notice">⚠ npm install 会执行项目中的 postinstall 脚本,请只对信任的项目使用。</div>
+        </section>
+
+        <!-- ③ 保存位置 -->
+        <section class="panel">
+          <h2><i>③</i> 保存位置(必填)</h2>
+          <div class="row">
+            <input id="f-output" type="text" readonly placeholder="请选择输出目录" />
+            <button id="btn-pick-output" class="ghost">浏览…</button>
+          </div>
+          <div class="hint" id="output-hint">默认建议:&lt;项目目录&gt;\release</div>
+        </section>
+
+        <div class="actions">
+          <button id="btn-start" class="primary" disabled>开始打包</button>
+          <button id="btn-cancel" class="danger hidden">■ 取消打包</button>
+        </div>
+      </section>
+
+      <section class="col log-col">
+        <section class="panel stage-panel">
+          <div class="stage-title">执行阶段</div>
+          <div class="stage-steps" id="stage-steps"><span class="hint">等待开始…</span></div>
+        </section>
+        <section class="panel log-panel">
+          <div class="panel-head">
+            <span>实时日志</span>
+            <button id="btn-clear-log" class="link">清空</button>
+          </div>
+          <div id="log" class="log" aria-live="polite"></div>
+        </section>
+        <section class="panel result-panel hidden" id="result-panel"></section>
+      </section>
+    </main>
+
+    <!-- 保存位置确认(必经步骤) -->
+    <div class="modal-mask hidden" id="confirm-mask">
+      <div class="modal">
+        <h3>确认打包</h3>
+        <p class="confirm-path">将生成以下文件,保存到:<code id="confirm-path"></code></p>
+        <ul class="confirm-list" id="confirm-list"></ul>
+        <div class="modal-actions">
+          <button id="btn-change-location" class="ghost">更改位置</button>
+          <button id="btn-confirm-start" class="primary">确认开始</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="toast hidden" id="toast"></div>
+
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>

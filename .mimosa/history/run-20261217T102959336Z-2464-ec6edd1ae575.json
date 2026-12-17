@@ -1,0 +1,45 @@
+{
+  "schemaVersion": "mimosa-finding-history/v1",
+  "runId": "20261217T102959336Z-2464-ec6edd1ae575",
+  "runStatus": "inconclusive",
+  "errors": [
+    "candidate-select:demo-app/build.js: candidate_limit_exceeded: 16 changed reviewable file(s) were not scanned because the limit is 20"
+  ],
+  "target": ".",
+  "revision": null,
+  "diffHash": "3795fd6ce24ec2838c35981c791180875bb2304fd5d382eedb432ab2a23cb99f",
+  "rulesVersion": "unavailable",
+  "recordedAt": "2026-12-17T10:29:59.336Z",
+  "timing": {
+    "startedAt": "2026-12-17T10:29:57.425Z",
+    "completedAt": "2026-12-17T10:29:59.336Z",
+    "durationMs": 1911
+  },
+  "tokens": {
+    "input": 0,
+    "output": 0,
+    "total": 0,
+    "modelCalls": 0,
+    "measurement": "known-zero"
+  },
+  "findings": {
+    "total": 10,
+    "bySeverity": {
+      "high": 3,
+      "low": 7
+    },
+    "byStatus": {
+      "static_verified": 3,
+      "candidate": 7
+    }
+  },
+  "coverage": {
+    "status": "partial",
+    "reasonCounts": {
+      "candidate_limit_exceeded": 1,
+      "project_check_failed": 1
+    }
+  },
+  "evidenceBoundary": "static_only",
+  "immutableReport": ".mimosa/reports/task-review-sess_69524b71-ce7b-4603-bb8d-7f5d8b4b6982-20261217T102959336Z-2464-ec6edd1ae575.json"
+}

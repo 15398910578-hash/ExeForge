@@ -1,0 +1,27 @@
+# ExeForge 自身的分发配置(与用户项目无关,仅打包本工具用)
+appId: com.exeforge.app
+productName: ExeForge
+directories:
+  output: release
+files:
+  - out/**
+asar: true
+win:
+  icon: build/icon.png
+  target:
+    - target: nsis
+      arch: [x64]
+    - target: portable
+      arch: [x64]
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  installerLanguages:
+    - zh_CN
+  language: '2052'
+  artifactName: ${productName}-${version}-Setup.${ext}
+portable:
+  artifactName: ${productName}-${version}-portable.${ext}

@@ -1,0 +1,933 @@
+{
+  "schema_version": "mimosa-task-review/v2",
+  "run_id": "20261217T102959336Z-2464-ec6edd1ae575",
+  "run_status": "inconclusive",
+  "errors": [
+    {
+      "stage": "candidate-select",
+      "target": "demo-app/build.js",
+      "reason": "candidate_limit_exceeded: 16 changed reviewable file(s) were not scanned because the limit is 20"
+    }
+  ],
+  "coverage": {
+    "schema_version": "mimosa-hook-coverage/v1",
+    "status": "partial",
+    "scope": "hook_observed_diff",
+    "baseline": {
+      "complete": true,
+      "captured_files": 32,
+      "candidate_limit": 5000,
+      "truncated": false,
+      "enumeration_error_count": 0,
+      "snapshot_error_count": 0,
+      "compensated_target_count": 32
+    },
+    "change_tracking": {
+      "touched_observed": 32,
+      "touched_retained": 32,
+      "truncated": false,
+      "bash_mutation": true,
+      "bash_discovered": 36,
+      "bash_discovery_limit": 80,
+      "bash_discovery_truncated": false
+    },
+    "candidates": {
+      "eligible_files": 36,
+      "selected_files": 20,
+      "limit": 20,
+      "truncated": true
+    },
+    "scanning": {
+      "required_files": 18,
+      "scanned_files": 18,
+      "skipped_files": 0,
+      "failed_files": 0,
+      "project_checks_required": 1,
+      "project_checks_completed": 1
+    },
+    "notification": {
+      "eligible_findings": 7,
+      "detailed_findings": 0,
+      "detail_limit": 3,
+      "truncated": true
+    },
+    "reason_counts": {
+      "candidate_limit_exceeded": 1,
+      "project_check_failed": 1
+    },
+    "reasons": [
+      {
+        "code": "candidate_limit_exceeded",
+        "stage": "candidate-select",
+        "target": "demo-app/build.js",
+        "detail": "16 changed reviewable file(s) were not scanned because the limit is 20",
+        "affects_completion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "candidate-select",
+        "target": "demo-app/build.js",
+        "detail": "candidate_limit_exceeded: 16 changed reviewable file(s) were not scanned because the limit is 20",
+        "affects_completion": true
+      }
+    ],
+    "reasons_truncated": false
+  },
+  "generated_at": "2026-12-17T10:29:59.336Z",
+  "session_id": "sess_69524b71-ce7b-4603-bb8d-7f5d8b4b6982",
+  "target": ".",
+  "revision": null,
+  "rules_version": "unavailable",
+  "diff_hash": "3795fd6ce24ec2838c35981c791180875bb2304fd5d382eedb432ab2a23cb99f",
+  "diff": {
+    "algorithm": "sha256",
+    "changed_file_count": 20,
+    "changed_files": [
+      {
+        "file": "demo-app/main.js",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 24
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "d8a5ef640880f0a39bcc49fcc4ab2873db367d2998bf7bdbc586ab1526582f81"
+      },
+      {
+        "file": "demo-app/package.json",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 16
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "9d1660b7bd134b1aa0b2ebc5bdded0244abd638fc40fc23af27566dba5d6c487"
+      },
+      {
+        "file": "electron.vite.config.ts",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 29
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "77956d5049eefa459d191000da2f587df5f30ea95e860dc6e3977d316ff70e1d"
+      },
+      {
+        "file": "package.json",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 27
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "36c93fbaa0e34cab69c3749d48854360b841e62d75ccd00c1afbe20fffe60264"
+      },
+      {
+        "file": "src/main/envcheck.ts",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 30
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "3b18fe47f4622aadec825c25ab8f7aadef19200e53780f63d7f327d524df51a3"
+      },
+      {
+        "file": "src/main/errors.ts",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 129
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "75c5a56172036fb774a350c3d6cdcf9c4ab65b3c67dfc57a3e9536a8c71f0067"
+      },
+      {
+        "file": "src/main/index.ts",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 63
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "cb90c35d1a9c42b718db5227ba2e0eeec0c5789712aef5a55410cf07007a64ff"
+      },
+      {
+        "file": "src/main/installer.ts",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 56
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "467e996accb4f676aaac2418220f680c41c615403a895ea8da0830bcaa1450f0"
+      },
+      {
+        "file": "src/main/ipc.ts",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 103
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "d3db91c6249b3942d4a3ab971a5934dab80f282144419d2d433a3e563ead5e52"
+      },
+      {
+        "file": "src/main/pngsize.ts",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 17
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "144066f1f7f2cf77f76398956c6cec16d619dd3ac0225f007670b58fe6e6c67c"
+      },
+      {
+        "file": "src/main/project.ts",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 81
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "3be3eea59bf8ae0f29d71ef2c7f8b214709d0a8747e4db8e65fbe53d5d3b387a"
+      },
+      {
+        "file": "src/main/runner.ts",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 229
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "7a225effcd445771f8541d62a8637ff22e8c66cdee1e1dee37f2ae0bf529d011"
+      },
+      {
+        "file": "src/main/store.ts",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 87
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "ae3fe60f661c0a190f59c7d1fc709ed4461e789932e7eec95f22e07f51efc645"
+      },
+      {
+        "file": "src/main/sysproc.ts",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 144
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "d0cb46bdd1ec555809897714fe7192203eec11300208cb862bde1b4678cd967f"
+      },
+      {
+        "file": "src/main/ymlgen.ts",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 91
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "15a3aae90988d279cb29da3cfaa84230e5557a8110471971b94ca55b13841100"
+      },
+      {
+        "file": "src/preload/index.ts",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 38
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "5072c3ee37c1110e92421ca3a86624897012b3ce2bef6e524ec803ff8db7fcae"
+      },
+      {
+        "file": "src/renderer/src/ansi.ts",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 132
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "f1fcb23262db91315bc61a4e4e8037970426cfde844bb1e9c7581b137a7d0b2a"
+      },
+      {
+        "file": "src/renderer/src/env.d.ts",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 9
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "ec489cff8cb3d476c019ffe3c58075f1a1bfdbdbd0753a45656848edc39b8711"
+      },
+      {
+        "file": "src/renderer/src/main.ts",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 633
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "dd616d810cb4476ba66ad6b45191cd1fbfafc62d19986aecab0fbdd160928b0d"
+      },
+      {
+        "file": "src/shared/types.ts",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 119
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "c6f0284078ffb0ba69dd5fa7ed920dbda991d753c41665a09b18e2db8cb90f42"
+      }
+    ]
+  },
+  "timing": {
+    "started_at": "2026-12-17T10:29:57.425Z",
+    "completed_at": "2026-12-17T10:29:59.336Z",
+    "duration_ms": 1911,
+    "measurement": "hook_wall_clock"
+  },
+  "tokens": {
+    "input": 0,
+    "output": 0,
+    "total": 0,
+    "model_calls": 0,
+    "measurement": "known-zero"
+  },
+  "telemetry": {
+    "schemaVersion": "mimosa-gate-telemetry/v1",
+    "profile": "gate",
+    "operation": "Stop",
+    "outcome": "partial/INCONCLUSIVE",
+    "latencyMs": 1911,
+    "peakMemoryBytes": 129236992,
+    "memoryMeasurement": "max-observed-process-rss",
+    "scannedFiles": 18,
+    "cache": {
+      "hits": 0,
+      "misses": 0,
+      "measurement": "not-applicable"
+    },
+    "denyCount": 0,
+    "tokens": {
+      "input": 0,
+      "output": 0,
+      "total": 0,
+      "modelCalls": 0,
+      "measurement": "known-zero"
+    }
+  },
+  "finding_count": 7,
+  "rewake_finding_count": 0,
+  "evidence_boundary": {
+    "scan": "candidate",
+    "static_fix_verification": "observed_static_only",
+    "runtime_verification": "not_performed"
+  },
+  "finding_events": [
+    {
+      "finding_id": "mimosa-fc0883d45ea89c982635be65",
+      "file": "src/main/sysproc.ts",
+      "line": 69,
+      "rule_id": "security",
+      "severity": "high",
+      "category": "命令注入",
+      "status": "blocked",
+      "decision": "deny",
+      "at": "2026-12-17T09:38:41.957Z",
+      "evidence": {
+        "kind": "source",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "source": "semgrep",
+        "evidence_hash": "31925193e24aefe9dcc5ed62b94989fca676416766e50127fe194fd532e52a5e",
+        "runtime_oracle": false
+      }
+    },
+    {
+      "finding_id": "mimosa-fc0883d45ea89c982635be65",
+      "file": "src/main/sysproc.ts",
+      "line": 67,
+      "rule_id": "security",
+      "severity": "high",
+      "category": "命令注入",
+      "status": "blocked",
+      "decision": "deny",
+      "at": "2026-12-17T09:38:57.904Z",
+      "evidence": {
+        "kind": "source",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "source": "semgrep",
+        "evidence_hash": "31925193e24aefe9dcc5ed62b94989fca676416766e50127fe194fd532e52a5e",
+        "runtime_oracle": false
+      }
+    },
+    {
+      "finding_id": "mimosa-b8f6e49057a987ea9e61cd8e",
+      "file": "src/main/sysproc.ts",
+      "line": 93,
+      "rule_id": "security",
+      "severity": "high",
+      "category": "命令注入",
+      "status": "blocked",
+      "decision": "deny",
+      "at": "2026-12-17T09:39:36.872Z",
+      "evidence": {
+        "kind": "source",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "source": "semgrep",
+        "evidence_hash": "a22d1889bfc93f932759b13cf671ddd36cb4eb529ea6dba78767779bcce8a9bf",
+        "runtime_oracle": false
+      }
+    },
+    {
+      "finding_id": "mimosa-fc0883d45ea89c982635be65",
+      "file": "src/main/sysproc.ts",
+      "line": 67,
+      "rule_id": "security",
+      "severity": "high",
+      "category": "命令注入",
+      "status": "fixed_candidate",
+      "decision": "repair_observed",
+      "at": "2026-12-17T09:40:45.097Z",
+      "evidence": {
+        "kind": "source",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "source": "semgrep",
+        "evidence_hash": "31925193e24aefe9dcc5ed62b94989fca676416766e50127fe194fd532e52a5e",
+        "candidate_before_evidence_hash": "31925193e24aefe9dcc5ed62b94989fca676416766e50127fe194fd532e52a5e",
+        "post_change_evidence_hash_at_previous_location": "c0163a0eade557391e531827412d46eee320fa2c5d9dc7ed6623aff0491a9bd5",
+        "runtime_oracle": false,
+        "verification": {
+          "method": "mimosa-posttool-static-rescan",
+          "finding_absent": true,
+          "runtime_oracle": false
+        }
+      }
+    },
+    {
+      "finding_id": "mimosa-fc0883d45ea89c982635be65",
+      "file": "src/main/sysproc.ts",
+      "line": 67,
+      "rule_id": "security",
+      "severity": "high",
+      "category": "命令注入",
+      "status": "static_verified",
+      "decision": "static_rescan_passed",
+      "at": "2026-12-17T09:40:45.097Z",
+      "evidence": {
+        "kind": "static_scan",
+        "boundary": "observed",
+        "producer": "deterministic",
+        "source": "semgrep",
+        "evidence_hash": "31925193e24aefe9dcc5ed62b94989fca676416766e50127fe194fd532e52a5e",
+        "candidate_before_evidence_hash": "31925193e24aefe9dcc5ed62b94989fca676416766e50127fe194fd532e52a5e",
+        "post_change_evidence_hash_at_previous_location": "c0163a0eade557391e531827412d46eee320fa2c5d9dc7ed6623aff0491a9bd5",
+        "runtime_oracle": false,
+        "verification": {
+          "method": "mimosa-posttool-static-rescan",
+          "finding_absent": true,
+          "runtime_oracle": false
+        }
+      }
+    },
+    {
+      "finding_id": "mimosa-b8f6e49057a987ea9e61cd8e",
+      "file": "src/main/sysproc.ts",
+      "line": 93,
+      "rule_id": "security",
+      "severity": "high",
+      "category": "命令注入",
+      "status": "fixed_candidate",
+      "decision": "repair_observed",
+      "at": "2026-12-17T09:40:45.097Z",
+      "evidence": {
+        "kind": "source",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "source": "semgrep",
+        "evidence_hash": "a22d1889bfc93f932759b13cf671ddd36cb4eb529ea6dba78767779bcce8a9bf",
+        "candidate_before_evidence_hash": "a22d1889bfc93f932759b13cf671ddd36cb4eb529ea6dba78767779bcce8a9bf",
+        "post_change_evidence_hash_at_previous_location": "d10b36aa74a59bcf4a88185837f658afaf3646eff2bb16c3928d0e9335e945d2",
+        "runtime_oracle": false,
+        "verification": {
+          "method": "mimosa-posttool-static-rescan",
+          "finding_absent": true,
+          "runtime_oracle": false
+        }
+      }
+    },
+    {
+      "finding_id": "mimosa-b8f6e49057a987ea9e61cd8e",
+      "file": "src/main/sysproc.ts",
+      "line": 93,
+      "rule_id": "security",
+      "severity": "high",
+      "category": "命令注入",
+      "status": "static_verified",
+      "decision": "static_rescan_passed",
+      "at": "2026-12-17T09:40:45.097Z",
+      "evidence": {
+        "kind": "static_scan",
+        "boundary": "observed",
+        "producer": "deterministic",
+        "source": "semgrep",
+        "evidence_hash": "a22d1889bfc93f932759b13cf671ddd36cb4eb529ea6dba78767779bcce8a9bf",
+        "candidate_before_evidence_hash": "a22d1889bfc93f932759b13cf671ddd36cb4eb529ea6dba78767779bcce8a9bf",
+        "post_change_evidence_hash_at_previous_location": "d10b36aa74a59bcf4a88185837f658afaf3646eff2bb16c3928d0e9335e945d2",
+        "runtime_oracle": false,
+        "verification": {
+          "method": "mimosa-posttool-static-rescan",
+          "finding_absent": true,
+          "runtime_oracle": false
+        }
+      }
+    },
+    {
+      "finding_id": "mimosa-38218735a7c7e80cbebcb18f",
+      "file": "src/renderer/src/ansi.ts",
+      "line": 101,
+      "rule_id": "security",
+      "severity": "high",
+      "category": "命令注入",
+      "status": "blocked",
+      "decision": "deny",
+      "at": "2026-12-17T09:44:19.110Z",
+      "evidence": {
+        "kind": "source",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "source": "semgrep",
+        "evidence_hash": "cee4b8882dcdf70448ab4c45d62ffc917ce6f4e9dca2056f7f019eeae767afe7",
+        "runtime_oracle": false
+      }
+    },
+    {
+      "finding_id": "mimosa-38218735a7c7e80cbebcb18f",
+      "file": "src/renderer/src/ansi.ts",
+      "line": 115,
+      "rule_id": "security",
+      "severity": "high",
+      "category": "命令注入",
+      "status": "blocked",
+      "decision": "deny",
+      "at": "2026-12-17T09:44:36.616Z",
+      "evidence": {
+        "kind": "source",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "source": "semgrep",
+        "evidence_hash": "cee4b8882dcdf70448ab4c45d62ffc917ce6f4e9dca2056f7f019eeae767afe7",
+        "runtime_oracle": false
+      }
+    },
+    {
+      "finding_id": "mimosa-38218735a7c7e80cbebcb18f",
+      "file": "src/renderer/src/ansi.ts",
+      "line": 115,
+      "rule_id": "security",
+      "severity": "high",
+      "category": "命令注入",
+      "status": "fixed_candidate",
+      "decision": "repair_observed",
+      "at": "2026-12-17T09:44:52.488Z",
+      "evidence": {
+        "kind": "source",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "source": "semgrep",
+        "evidence_hash": "cee4b8882dcdf70448ab4c45d62ffc917ce6f4e9dca2056f7f019eeae767afe7",
+        "candidate_before_evidence_hash": "cee4b8882dcdf70448ab4c45d62ffc917ce6f4e9dca2056f7f019eeae767afe7",
+        "post_change_evidence_hash_at_previous_location": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "runtime_oracle": false,
+        "verification": {
+          "method": "mimosa-posttool-static-rescan",
+          "finding_absent": true,
+          "runtime_oracle": false
+        }
+      }
+    },
+    {
+      "finding_id": "mimosa-38218735a7c7e80cbebcb18f",
+      "file": "src/renderer/src/ansi.ts",
+      "line": 115,
+      "rule_id": "security",
+      "severity": "high",
+      "category": "命令注入",
+      "status": "static_verified",
+      "decision": "static_rescan_passed",
+      "at": "2026-12-17T09:44:52.488Z",
+      "evidence": {
+        "kind": "static_scan",
+        "boundary": "observed",
+        "producer": "deterministic",
+        "source": "semgrep",
+        "evidence_hash": "cee4b8882dcdf70448ab4c45d62ffc917ce6f4e9dca2056f7f019eeae767afe7",
+        "candidate_before_evidence_hash": "cee4b8882dcdf70448ab4c45d62ffc917ce6f4e9dca2056f7f019eeae767afe7",
+        "post_change_evidence_hash_at_previous_location": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "runtime_oracle": false,
+        "verification": {
+          "method": "mimosa-posttool-static-rescan",
+          "finding_absent": true,
+          "runtime_oracle": false
+        }
+      }
+    },
+    {
+      "finding_id": "mimosa-59c0c9d14812c935a745ff55",
+      "file": "package.json",
+      "line": 17,
+      "rule_id": "mimosa.supply.version-range",
+      "severity": "low",
+      "category": "manifest",
+      "status": "candidate",
+      "decision": "observe",
+      "at": "2026-12-17T10:29:59.336Z",
+      "evidence": {
+        "kind": "static_scan",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "source": "semgrep",
+        "evidence_hash": "494d0dabd47c41cd3ba8ff1013d7c851fac917fd9c96677a4ce6c88409968be6",
+        "runtime_oracle": false
+      }
+    },
+    {
+      "finding_id": "mimosa-b352ac1bf2b42f47cae195cd",
+      "file": "package.json",
+      "line": 20,
+      "rule_id": "mimosa.supply.version-range",
+      "severity": "low",
+      "category": "manifest",
+      "status": "candidate",
+      "decision": "observe",
+      "at": "2026-12-17T10:29:59.336Z",
+      "evidence": {
+        "kind": "static_scan",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "source": "semgrep",
+        "evidence_hash": "f1386020e6cf4d0995ba35e5d35b42f647bd99d68511c2a6927a6aa62ba5aa1a",
+        "runtime_oracle": false
+      }
+    },
+    {
+      "finding_id": "mimosa-6ee2446824f782c8e20566cb",
+      "file": "package.json",
+      "line": 22,
+      "rule_id": "mimosa.supply.version-range",
+      "severity": "low",
+      "category": "manifest",
+      "status": "candidate",
+      "decision": "observe",
+      "at": "2026-12-17T10:29:59.336Z",
+      "evidence": {
+        "kind": "static_scan",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "source": "semgrep",
+        "evidence_hash": "c28941c033e47ec316849423bb461d0fdd4efed2c493c30270f1e3c14dfaa896",
+        "runtime_oracle": false
+      }
+    },
+    {
+      "finding_id": "mimosa-4b5888999fbd8029774e817b",
+      "file": "package.json",
+      "line": 23,
+      "rule_id": "mimosa.supply.version-range",
+      "severity": "low",
+      "category": "manifest",
+      "status": "candidate",
+      "decision": "observe",
+      "at": "2026-12-17T10:29:59.336Z",
+      "evidence": {
+        "kind": "static_scan",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "source": "semgrep",
+        "evidence_hash": "4b27ee46cf0f84b69010c85c3f06ccfa5ab43e5d642970e328240eed85ba9b04",
+        "runtime_oracle": false
+      }
+    },
+    {
+      "finding_id": "mimosa-345fbe23d1ef4d808ec18218",
+      "file": "package.json",
+      "line": 24,
+      "rule_id": "mimosa.supply.version-range",
+      "severity": "low",
+      "category": "manifest",
+      "status": "candidate",
+      "decision": "observe",
+      "at": "2026-12-17T10:29:59.336Z",
+      "evidence": {
+        "kind": "static_scan",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "source": "semgrep",
+        "evidence_hash": "821da6eaa34822a69dd3a0a11145e17eb7efd84554ac0b4cfd70d2c4d1759ff2",
+        "runtime_oracle": false
+      }
+    },
+    {
+      "finding_id": "mimosa-c0bdc9e8ce7307c58b022020",
+      "file": "package.json",
+      "line": 25,
+      "rule_id": "mimosa.supply.version-range",
+      "severity": "low",
+      "category": "manifest",
+      "status": "candidate",
+      "decision": "observe",
+      "at": "2026-12-17T10:29:59.336Z",
+      "evidence": {
+        "kind": "static_scan",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "source": "semgrep",
+        "evidence_hash": "b64e05eb97a07df0386145ada73e8692528956834f4e77fab1cd50f9fb0db35f",
+        "runtime_oracle": false
+      }
+    },
+    {
+      "finding_id": "mimosa-d113f9a6e654ccb6522efdab",
+      "file": "demo-app/package.json",
+      "line": 14,
+      "rule_id": "mimosa.supply.version-range",
+      "severity": "low",
+      "category": "manifest",
+      "status": "candidate",
+      "decision": "observe",
+      "at": "2026-12-17T10:29:59.336Z",
+      "evidence": {
+        "kind": "static_scan",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "source": "semgrep",
+        "evidence_hash": "b56b0f6c8406652be1fb20fc4a17565fd11536dfc8517ef9336d4855a8a71faf",
+        "runtime_oracle": false
+      }
+    }
+  ],
+  "findings": [
+    {
+      "finding_id": "mimosa-59c0c9d14812c935a745ff55",
+      "file": "package.json",
+      "line": 17,
+      "end_line": 17,
+      "rule_id": "mimosa.supply.version-range",
+      "severity": "low",
+      "category": "manifest",
+      "kind": "semgrep",
+      "advisory": false,
+      "status": "candidate",
+      "evidence_boundary": "candidate",
+      "evidence": [
+        {
+          "kind": "static_scan",
+          "boundary": "candidate",
+          "producer": "deterministic",
+          "source": "semgrep",
+          "file": "package.json",
+          "line": 17,
+          "evidence_hash": "494d0dabd47c41cd3ba8ff1013d7c851fac917fd9c96677a4ce6c88409968be6",
+          "runtime_oracle": false
+        }
+      ],
+      "already_reported_to_agent": false,
+      "selected_for_rewake": false
+    },
+    {
+      "finding_id": "mimosa-b352ac1bf2b42f47cae195cd",
+      "file": "package.json",
+      "line": 20,
+      "end_line": 20,
+      "rule_id": "mimosa.supply.version-range",
+      "severity": "low",
+      "category": "manifest",
+      "kind": "semgrep",
+      "advisory": false,
+      "status": "candidate",
+      "evidence_boundary": "candidate",
+      "evidence": [
+        {
+          "kind": "static_scan",
+          "boundary": "candidate",
+          "producer": "deterministic",
+          "source": "semgrep",
+          "file": "package.json",
+          "line": 20,
+          "evidence_hash": "f1386020e6cf4d0995ba35e5d35b42f647bd99d68511c2a6927a6aa62ba5aa1a",
+          "runtime_oracle": false
+        }
+      ],
+      "already_reported_to_agent": false,
+      "selected_for_rewake": false
+    },
+    {
+      "finding_id": "mimosa-6ee2446824f782c8e20566cb",
+      "file": "package.json",
+      "line": 22,
+      "end_line": 22,
+      "rule_id": "mimosa.supply.version-range",
+      "severity": "low",
+      "category": "manifest",
+      "kind": "semgrep",
+      "advisory": false,
+      "status": "candidate",
+      "evidence_boundary": "candidate",
+      "evidence": [
+        {
+          "kind": "static_scan",
+          "boundary": "candidate",
+          "producer": "deterministic",
+          "source": "semgrep",
+          "file": "package.json",
+          "line": 22,
+          "evidence_hash": "c28941c033e47ec316849423bb461d0fdd4efed2c493c30270f1e3c14dfaa896",
+          "runtime_oracle": false
+        }
+      ],
+      "already_reported_to_agent": false,
+      "selected_for_rewake": false
+    },
+    {
+      "finding_id": "mimosa-4b5888999fbd8029774e817b",
+      "file": "package.json",
+      "line": 23,
+      "end_line": 23,
+      "rule_id": "mimosa.supply.version-range",
+      "severity": "low",
+      "category": "manifest",
+      "kind": "semgrep",
+      "advisory": false,
+      "status": "candidate",
+      "evidence_boundary": "candidate",
+      "evidence": [
+        {
+          "kind": "static_scan",
+          "boundary": "candidate",
+          "producer": "deterministic",
+          "source": "semgrep",
+          "file": "package.json",
+          "line": 23,
+          "evidence_hash": "4b27ee46cf0f84b69010c85c3f06ccfa5ab43e5d642970e328240eed85ba9b04",
+          "runtime_oracle": false
+        }
+      ],
+      "already_reported_to_agent": false,
+      "selected_for_rewake": false
+    },
+    {
+      "finding_id": "mimosa-345fbe23d1ef4d808ec18218",
+      "file": "package.json",
+      "line": 24,
+      "end_line": 24,
+      "rule_id": "mimosa.supply.version-range",
+      "severity": "low",
+      "category": "manifest",
+      "kind": "semgrep",
+      "advisory": false,
+      "status": "candidate",
+      "evidence_boundary": "candidate",
+      "evidence": [
+        {
+          "kind": "static_scan",
+          "boundary": "candidate",
+          "producer": "deterministic",
+          "source": "semgrep",
+          "file": "package.json",
+          "line": 24,
+          "evidence_hash": "821da6eaa34822a69dd3a0a11145e17eb7efd84554ac0b4cfd70d2c4d1759ff2",
+          "runtime_oracle": false
+        }
+      ],
+      "already_reported_to_agent": false,
+      "selected_for_rewake": false
+    },
+    {
+      "finding_id": "mimosa-c0bdc9e8ce7307c58b022020",
+      "file": "package.json",
+      "line": 25,
+      "end_line": 25,
+      "rule_id": "mimosa.supply.version-range",
+      "severity": "low",
+      "category": "manifest",
+      "kind": "semgrep",
+      "advisory": false,
+      "status": "candidate",
+      "evidence_boundary": "candidate",
+      "evidence": [
+        {
+          "kind": "static_scan",
+          "boundary": "candidate",
+          "producer": "deterministic",
+          "source": "semgrep",
+          "file": "package.json",
+          "line": 25,
+          "evidence_hash": "b64e05eb97a07df0386145ada73e8692528956834f4e77fab1cd50f9fb0db35f",
+          "runtime_oracle": false
+        }
+      ],
+      "already_reported_to_agent": false,
+      "selected_for_rewake": false
+    },
+    {
+      "finding_id": "mimosa-d113f9a6e654ccb6522efdab",
+      "file": "demo-app/package.json",
+      "line": 14,
+      "end_line": 14,
+      "rule_id": "mimosa.supply.version-range",
+      "severity": "low",
+      "category": "manifest",
+      "kind": "semgrep",
+      "advisory": false,
+      "status": "candidate",
+      "evidence_boundary": "candidate",
+      "evidence": [
+        {
+          "kind": "static_scan",
+          "boundary": "candidate",
+          "producer": "deterministic",
+          "source": "semgrep",
+          "file": "demo-app/package.json",
+          "line": 14,
+          "evidence_hash": "b56b0f6c8406652be1fb20fc4a17565fd11536dfc8517ef9336d4855a8a71faf",
+          "runtime_oracle": false
+        }
+      ],
+      "already_reported_to_agent": false,
+      "selected_for_rewake": false
+    }
+  ],
+  "artifacts": {
+    "immutable_report": ".mimosa/reports/task-review-sess_69524b71-ce7b-4603-bb8d-7f5d8b4b6982-20261217T102959336Z-2464-ec6edd1ae575.json",
+    "latest_report": ".mimosa/reports/task-review-sess_69524b71-ce7b-4603-bb8d-7f5d8b4b6982.json",
+    "history_summary": ".mimosa/history/run-20261217T102959336Z-2464-ec6edd1ae575.json"
+  }
+}
